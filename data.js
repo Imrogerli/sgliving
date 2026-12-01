@@ -8,14 +8,14 @@
  *   - 演唱会/活动过期后设 active: false
  *   - 每日 sg-living-daily-update 任务负责更新此文件
  *
- * 最后更新：2026-11-26
+ * 最后更新：2026-12-01
  * 版本：4.0
  */
 
 const SGLIVING_DATA = {
 
   meta: {
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-01",
     version: "4.0",
     note: "数据持续累积，active:false 表示已关闭/过期"
   },
@@ -7978,6 +7978,246 @@ const SGLIVING_DATA = {
       "ratingDesc": "梅酒品鉴 · 小酌约会",
       "active": true
     },
+    {
+      "id": "xhs-yimanfen-dessert-313-somerset-2026",
+      "name": "怡满分糖水 Yi Man Fen Dessert（杭州爆款糖水 · 海外首店 · 313@somerset）",
+      "categories": [
+        "dessert"
+      ],
+      "rating": 4.4,
+      "openDate": "2026-07",
+      "price": "S$6–9/人",
+      "description": "姐妹们！国内小红书刷屏的杭州糖水「怡满分」海外第一家就开在乌节路 313@somerset！招牌杨枝甘露 S$7.6 芒果给得超大方，满分大满碗 S$8.2 料多到能当下午茶正餐，嫩豆花系列软滑不腻，还有迪拜巧克力爆浆款和 800 下手打港式鸳鸯。逛完乌节路来一碗，甜度刚好不齁，绝绝子～周末下午排队人多，建议工作日或晚饭后去！",
+      "tags": [
+        "糖水",
+        "中国品牌",
+        "杭州",
+        "乌节路",
+        "小红书爆款"
+      ],
+      "address": "313 Orchard Road, #02-50 & #02-K4, 313@somerset, Singapore 238895",
+      "badge": "hot",
+      "badgeText": "📕 小红书爆款",
+      "emoji": "🥭",
+      "bgGradient": "linear-gradient(135deg,#fde68a,#ea580c)",
+      "catLabel": "甜品糖水",
+      "catDesc": "杭州糖水品牌 / 313@somerset 2 楼",
+      "ratingDesc": "杨枝甘露 · 满分大满碗",
+      "active": true
+    },
+    {
+      "id": "sogurt-one-holland-village-2026-12",
+      "name": "Sogurt 酸奶冰淇淋回归（One Holland Village 旗舰店）",
+      "categories": [
+        "dessert"
+      ],
+      "rating": 4.2,
+      "openDate": "2026-12",
+      "price": "S$6–12/人",
+      "description": "老新加坡人的青春回忆！当年风靡全岛的低脂冻酸奶 Sogurt 停业 8 年后宣布 12 月在 One Holland Village 重开旗舰店。以前最爱它的自助 topping 吧，水果、麻薯、饼干随便加，孩子会玩得很开心。新菜单和具体开业日还没公布，Holland V 周末遛娃时可以顺路看看开了没～",
+      "tags": [
+        "冻酸奶",
+        "回归",
+        "亲子友好",
+        "Holland Village"
+      ],
+      "address": "One Holland Village, 7 Holland Village Way, Singapore 275748",
+      "badge": "new",
+      "badgeText": "🆕 12 月回归",
+      "emoji": "🍦",
+      "bgGradient": "linear-gradient(135deg,#fbcfe8,#be185d)",
+      "catLabel": "甜品",
+      "catDesc": "本土冻酸奶 / One Holland Village",
+      "ratingDesc": "自助 topping · 停业 8 年回归",
+      "active": true
+    },
+    {
+      "id": "soup-curry-ki-setsu-fortune-centre-2026-10",
+      "name": "Soup Curry by Ki-setsu 北海道汤咖喱（Fortune Centre）",
+      "categories": [
+        "restaurant"
+      ],
+      "rating": 4.3,
+      "openDate": "2026-10",
+      "price": "S$10–20/人",
+      "description": "天气一下雨就想喝点热乎的？北海道风汤咖喱终于有平价版了！招牌鸡腿汤咖喱 S$14.8，汤底香料味浓但不呛，蔬菜烤得很香，配一份柚子白萝卜薄片 S$4.8 解腻。Fortune Centre 4 楼小店，Bugis 附近上班族午餐好选择，汤咖喱辣度可调，带小朋友点不辣也 OK。",
+      "tags": [
+        "日料",
+        "汤咖喱",
+        "北海道",
+        "Bugis"
+      ],
+      "address": "190 Middle Road, #04-13 Fortune Centre, Singapore 188979",
+      "badge": "new",
+      "badgeText": "🆕 新开业",
+      "emoji": "🍛",
+      "bgGradient": "linear-gradient(135deg,#fcd34d,#b45309)",
+      "catLabel": "日式料理",
+      "catDesc": "北海道汤咖喱 / Fortune Centre",
+      "ratingDesc": "鸡腿汤咖喱 S$14.8",
+      "active": true
+    },
+    {
+      "id": "xhs-limcha-teochew-tea-east-coast-2026-12",
+      "name": "林茶 Limcha Teahouse（潮州功夫茶 × 泡泡茶 · East Coast Road）",
+      "categories": [
+        "dessert"
+      ],
+      "rating": 4.6,
+      "openDate": "2026-12",
+      "price": "S$6–15/人",
+      "description": "姐妹们！东海岸这家「给 Gen Z 阿嬷的泡泡茶」被种草帖刷屏了！林茶把潮州单丛做成冰奶泡泡茶，龙眼口味清爽不腻、甜度刚好，必点招牌「鸭屎香」。每单送一只迷你潮州小茶壶，还有免费闻香台帮你选茶，想更有仪式感就点一泡功夫茶，看师傅现场「关公巡城」，拍照出片绝绝子～周一周二休息别扑空！",
+      "tags": [
+        "潮州茶",
+        "功夫茶",
+        "泡泡茶",
+        "East Coast",
+        "小红书爆款"
+      ],
+      "address": "93 East Coast Road, #02-00, Singapore 428792",
+      "badge": "hot",
+      "badgeText": "📕 小红书爆款",
+      "emoji": "🫖",
+      "bgGradient": "linear-gradient(135deg,#fde68a,#78350f)",
+      "catLabel": "甜品饮品",
+      "catDesc": "潮州单丛茶馆 / 东海岸",
+      "ratingDesc": "鸭屎香 · 送迷你茶壶",
+      "active": true
+    },
+    {
+      "id": "tomacado-paragon-2026-12",
+      "name": "Tomacado 花厨（中国网红花园餐厅 · Paragon）",
+      "categories": [
+        "restaurant"
+      ],
+      "rating": 4.3,
+      "openDate": "2026-12",
+      "price": "S$30–90/人",
+      "description": "国内满屏鲜花的网红餐厅「花厨」开到乌节路 Paragon 了！一进门就是花海，带妈妈、闺蜜聚餐拍照很有面子。菜式中西日融合，招牌蜂蜜烤南瓜沙拉（S$24++）清甜好入口，招牌烤鸡（S$34++ 半只）适合一家人分，想犒劳自己可以点 MBS 6/7 和牛牛排。周末 10 点就开门，早午餐时段光线最好。",
+      "tags": [
+        "中国品牌",
+        "花园餐厅",
+        "Paragon",
+        "拍照打卡",
+        "家庭聚餐"
+      ],
+      "address": "290 Orchard Road, #01-22, Paragon, Singapore 238859",
+      "badge": "new",
+      "badgeText": "🌸 中国品牌",
+      "emoji": "🌷",
+      "bgGradient": "linear-gradient(135deg,#fbcfe8,#9d174d)",
+      "catLabel": "融合餐厅",
+      "catDesc": "中国网红花园餐厅 / 乌节路",
+      "ratingDesc": "花海环境 · 烤鸡必点",
+      "active": true
+    },
+    {
+      "id": "watcha-matcha-telok-ayer-2026-12",
+      "name": "Watcha Matcha（自选抹茶吧 · Telok Ayer）",
+      "categories": [
+        "dessert"
+      ],
+      "rating": 4.3,
+      "openDate": "2026-12",
+      "price": "S$7–12/人",
+      "description": "12 月 4 日开业的「自选抹茶吧」，可以自己挑不同产地的抹茶粉再现点现刷，抹茶控终于能按自己口味调浓淡。位置在直落亚逸 Stanley Street，上班族午后来一杯刚好；早上 10 点到傍晚 6 点营业，周末逛完牛车水顺路打卡。",
+      "tags": [
+        "抹茶",
+        "新店",
+        "Telok Ayer",
+        "饮品"
+      ],
+      "address": "15 & 16 Stanley Street, Singapore 068734",
+      "badge": "new",
+      "badgeText": "🍵 12/4 新开",
+      "emoji": "🍵",
+      "bgGradient": "linear-gradient(135deg,#d9f99d,#3f6212)",
+      "catLabel": "甜品饮品",
+      "catDesc": "自选抹茶吧 / 直落亚逸",
+      "ratingDesc": "自选产地 · 现刷",
+      "active": true
+    },
+    {
+      "id": "revolver-tras-street-refresh-2026-12",
+      "name": "Revolver（印度炭炉烧烤 · 主厨回归焕新 · Tras Street）",
+      "categories": [
+        "restaurant",
+        "finedining"
+      ],
+      "rating": 4.5,
+      "openDate": "2026-11",
+      "price": "S$99+/人（品鉴菜单）",
+      "description": "丹戎巴葛这家人气印度炭炉餐厅换了主厨回归、菜单全新升级！辣味油甘鱼下巴、泥蟹 Kulchette、果阿猪五花都很有记忆点，吃惯中餐的朋友会喜欢它的烟火气和香料层次。品鉴菜单 S$99 起，也可以单点（S$8 起），适合约会或朋友小聚。",
+      "tags": [
+        "印度菜",
+        "炭炉烧烤",
+        "Tras Street",
+        "约会"
+      ],
+      "address": "56 Tras Street, Singapore 078995",
+      "badge": "trending",
+      "badgeText": "🔥 焕新回归",
+      "emoji": "🔥",
+      "bgGradient": "linear-gradient(135deg,#fdba74,#7c2d12)",
+      "catLabel": "印度料理",
+      "catDesc": "炭炉烧烤品鉴 / 丹戎巴葛",
+      "ratingDesc": "主厨回归 · 烟火香料",
+      "active": true
+    },
+    {
+      "id": "restaurant-jag-stpi-robertson-quay-2026-11",
+      "name": "Restaurant Jag（米其林蔬菜系法餐 · 新址 STPI 罗拔申码头）",
+      "categories": [
+        "finedining",
+        "michelin"
+      ],
+      "rating": 4.6,
+      "openDate": "2026-11",
+      "price": "S$198–328++/人",
+      "description": "以野生香草和蔬菜为主角的法式餐厅 Jag 搬进罗拔申码头 STPI 艺术空间，环境更雅致。招牌「Grand Dinner」品鉴菜单 S$328++，佛手瓜配海螯虾这种组合很惊艳；预算友好点可以选 S$198++ 起的菜单。结婚纪念日、给爸妈庆生都很合适，记得提前订位。",
+      "tags": [
+        "法餐",
+        "蔬菜料理",
+        "罗拔申码头",
+        "纪念日"
+      ],
+      "address": "41 Robertson Quay, #02-02, STPI Creative Workshop & Gallery, Singapore 238236",
+      "badge": "finedining",
+      "badgeText": "🌿 新址开业",
+      "emoji": "🌿",
+      "bgGradient": "linear-gradient(135deg,#bbf7d0,#14532d)",
+      "catLabel": "精致法餐",
+      "catDesc": "蔬菜系品鉴 / 罗拔申码头",
+      "ratingDesc": "香草蔬菜 · 艺术空间",
+      "active": true
+    },
+    {
+      "id": "brew33-doubletree-robertson-quay-2026-11",
+      "name": "Brew:33（咖啡 × 曲奇 × 精酿 · DoubleTree 罗拔申码头）",
+      "categories": [
+        "snack",
+        "dessert"
+      ],
+      "rating": 4.2,
+      "openDate": "2026-11",
+      "price": "S$6–25/人",
+      "description": "DoubleTree 酒店新开的小馆，白天咖啡配酒店招牌巧克力曲奇，晚上换成精酿啤酒。桂花梨子奶油艾尔很有东方味，本地「肉干」迷你汉堡是下酒神器。沿河散步累了进来歇脚，大人喝一杯、孩子吃块热曲奇，刚刚好。",
+      "tags": [
+        "咖啡",
+        "曲奇",
+        "精酿",
+        "罗拔申码头"
+      ],
+      "address": "401 Havelock Road, DoubleTree by Hilton Singapore Robertson Quay, Singapore 169631",
+      "badge": "new",
+      "badgeText": "🍪 新开",
+      "emoji": "🍪",
+      "bgGradient": "linear-gradient(135deg,#fed7aa,#92400e)",
+      "catLabel": "咖啡小馆",
+      "catDesc": "咖啡曲奇精酿 / 河畔",
+      "ratingDesc": "桂花梨子艾尔 · 肉干汉堡",
+      "active": true
+    }
   ],
 
 
@@ -8099,7 +8339,7 @@ const SGLIVING_DATA = {
       ticketUrl: "https://affordableartfair.com/fairs/singapore/",
       btnText: "官网购票",
       sortDate: "2026-11-26",
-      active: true
+      active: false
     },
 
     {
@@ -8355,7 +8595,7 @@ const SGLIVING_DATA = {
       ticketUrl: "https://www.ticketmaster.sg/search?q=BABYMONSTER+Singapore",
       btnText: "Ticketmaster 购票",
       sortDate: "2026-11-28",
-      active: true
+      active: false
     },
 
     // ── 🆕 2026-09-14 每日更新新增 ──────────
@@ -12500,7 +12740,7 @@ const SGLIVING_DATA = {
       ticketUrl: "https://www.sistic.com.sg/events/search?q=LE+SSERAFIM",
       btnText: "购票",
       sortDate: "2026-11-28",
-      active: true
+      active: false
     },
 
     {
@@ -13131,7 +13371,7 @@ const SGLIVING_DATA = {
       ticketUrl: "https://ticketmaster.sg/activity/detail/26sg_fkj",
       btnText: "Ticketmaster 购票",
       sortDate: "2026-11-29",
-      active: true
+      active: false
     },
     {
       type: "event",
@@ -13158,7 +13398,7 @@ const SGLIVING_DATA = {
     {
       type: "event",
       priority: "normal",
-      active: true,
+      active: false,
       id: "anime-festival-asia-2026-11",
       name: "Anime Festival Asia 2026 亚洲动漫节",
       month: "NOV",
@@ -13329,7 +13569,7 @@ const SGLIVING_DATA = {
       "priceNote": "适合 5 岁以上孩子",
       "ticketUrl": "https://www.marinabaysands.com/entertainment/shows/the-nutcracker-by-state-ballet-of-georgia.html",
       "btnText": "官网购票",
-      "active": true
+      "active": false
     },
     {
       "id": "christmas-wonderland-gbtb-2026",
@@ -13373,7 +13613,7 @@ const SGLIVING_DATA = {
       "priceNote": "以 Ticketmaster 页面为准",
       "ticketUrl": "https://ticketmaster.sg/activity/detail/26sg_mahiru",
       "btnText": "Ticketmaster 购票",
-      "active": true
+      "active": false
     },
     {
       "id": "malcolm-todd-star-theatre-2026-11",
@@ -13395,7 +13635,7 @@ const SGLIVING_DATA = {
       "priceNote": "以 Ticketmaster 页面为准",
       "ticketUrl": "https://ticketmaster.sg/activity/detail/26sg_malcolmtodd",
       "btnText": "Ticketmaster 购票",
-      "active": true
+      "active": false
     },
     {
       "id": "chasing-abbey-esplanade-2026-12",
@@ -13637,7 +13877,7 @@ const SGLIVING_DATA = {
       "ticketUrl": "https://enablinglivesfestival.sg/",
       "btnText": "查看节目",
       "sortDate": "2026-11-28",
-      "active": true
+      "active": false
     },
     {
       "id": "kampong-kakee-karnival-punggol-2026-11",
@@ -13659,7 +13899,7 @@ const SGLIVING_DATA = {
       "ticketUrl": "https://www.facebook.com/OnePunggol",
       "btnText": "活动详情",
       "sortDate": "2026-11-28",
-      "active": true
+      "active": false
     },
     {
       "id": "sacred-caves-dunhuang-acm-2026",
@@ -13813,7 +14053,7 @@ const SGLIVING_DATA = {
       "ticketUrl": "https://www.google.com/search?q=Christmas+Together+Sustainable+Markets+SG+2026+Marina+Bay+Sands",
       "btnText": "查看详情",
       "sortDate": "2026-11-27",
-      "active": true
+      "active": false
     },
     {
       "id": "monkey-goes-west-wildrice-2026-11",
@@ -13879,7 +14119,7 @@ const SGLIVING_DATA = {
       "ticketUrl": "https://www.esplanade.com/whats-on/festivals-and-series/kalaa-utsavam-indian-festival-of-arts/2026/kalaa-utsavam-opening-performance",
       "btnText": "查看节目",
       "sortDate": "2026-11-20",
-      "active": true
+      "active": false
     },
     {
       "id": "boutiques-sg-gifting-edition-2026-11",
@@ -13945,7 +14185,7 @@ const SGLIVING_DATA = {
       "ticketUrl": "https://hyrox.com/event/aia-hyrox-singapore/",
       "btnText": "报名 / 购票",
       "sortDate": "2026-11-26",
-      "active": true
+      "active": false
     },
     {
       "id": "sienna-spiro-capitol-2027-01",
@@ -14011,7 +14251,7 @@ const SGLIVING_DATA = {
       "ticketUrl": "https://sakematsuri.sg/",
       "btnText": "立即购票",
       "sortDate": "2026-11-28",
-      "active": true
+      "active": false
     },
     {
       "id": "sj60-musubi-festival-mbs-2026-11",
@@ -14033,7 +14273,7 @@ const SGLIVING_DATA = {
       "ticketUrl": "https://www.sistic.com.sg/events/musubi1126",
       "btnText": "立即购票",
       "sortDate": "2026-11-28",
-      "active": true
+      "active": false
     },
     {
       "id": "anjunabeats-warehouse-power-station-2026-12",
@@ -14365,6 +14605,248 @@ const SGLIVING_DATA = {
       "sortDate": "2026-11-27",
       "active": true
     },
+    {
+      "id": "come-together-esplanade-free-concerts-2026-12",
+      "name": "Come Together 2026 · 滨海艺术中心 12 月免费音乐会",
+      "type": "concert",
+      "priority": "normal",
+      "month": "DEC",
+      "day": "02",
+      "dow": "周三",
+      "dateColor": "linear-gradient(135deg,#f472b6,#9d174d)",
+      "typeLabel": "🎵 免费音乐会",
+      "typeColor": "#ec4899",
+      "description": "整个 12 月 Esplanade 大堂和户外剧场都有免费现场音乐，无需预约。12月11日（周五）有儿童圣诞专场（游戏 + 圣诞歌），12月31日户外剧场跨年演出并可看滨海湾烟花，带孩子散步顺便听歌很合适。",
+      "venue": "Esplanade Concourse & DBS Foundation Outdoor Theatre, 1 Esplanade Drive, Singapore 038981",
+      "dateRange": "12月2日（周三）– 12月31日（周四），场次见官网",
+      "ticketInfo": "🆓 免费入场，无需预约",
+      "price": "免费",
+      "priceNote": "大堂场次 6:45pm / 7:45pm，每场约 30 分钟",
+      "ticketUrl": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026",
+      "btnText": "查看节目表",
+      "sortDate": "2026-12-02",
+      "active": true
+    },
+    {
+      "id": "new-boyz-star-theatre-2026-12",
+      "name": "New Boyz 新乐园《Meraung》新加坡演唱会",
+      "type": "concert",
+      "priority": "normal",
+      "month": "DEC",
+      "day": "05",
+      "dow": "周六",
+      "dateColor": "linear-gradient(135deg,#38bdf8,#1e3a8a)",
+      "typeLabel": "🎤 华语演唱会",
+      "typeColor": "#3b82f6",
+      "description": "马来西亚组合 New Boyz 新乐园来 The Star Theatre 开唱！80、90 后青春回忆杀，适合约上老同学一起去合唱。",
+      "venue": "The Star Theatre, 1 Vista Exchange Green, Singapore 138617",
+      "dateRange": "12月5日（周六）8pm",
+      "ticketInfo": "🎫 SISTIC 售票中",
+      "price": "S$69–259",
+      "priceNote": "另收订票手续费",
+      "ticketUrl": "https://www.sistic.com.sg/events/1634124",
+      "btnText": "SISTIC 购票",
+      "sortDate": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "kallang-countdown-2027-highlight",
+      "name": "The Kallang Countdown 2027 跨年演唱会（HIGHLIGHT 领衔）",
+      "type": "concert",
+      "priority": "featured",
+      "month": "DEC",
+      "day": "31",
+      "dow": "周四",
+      "dateColor": "linear-gradient(135deg,#facc15,#7c2d12)",
+      "typeLabel": "🎆 跨年演唱会",
+      "typeColor": "#f59e0b",
+      "description": "K-pop 男团 HIGHLIGHT（前 BEAST）领衔加里东跨年，同台还有 MIMIFLY、Yung Raja、Sobs、插班生 The Freshman 等本地乐手。票价只要 S$28/38 还送荧光棒、雨衣和饮用水，性价比超高！注意：全场站票，12 岁以下或身高不足 1.2 米儿童不能入场。",
+      "venue": "Stadium Roar, The Kallang, 1 Stadium Drive, Singapore 397629",
+      "dateRange": "12月31日（周四）8:30pm（7:30pm 入场）",
+      "ticketInfo": "🎫 已开售（每账户限 4 张）",
+      "price": "S$28–38",
+      "priceNote": "另收 S$2–3 手续费 · 全场站票",
+      "ticketUrl": "https://www.thekallang.com.sg/en/things-to-do/events/the-kallang-countdown-2027-concert.html",
+      "btnText": "官网购票",
+      "sortDate": "2026-12-31",
+      "active": true
+    },
+    {
+      "id": "doh-kyung-soo-day-off-indoor-stadium-2027-01",
+      "name": "EXO 都暻秀 D.O.《DAY OFF》新加坡演唱会",
+      "type": "concert",
+      "priority": "featured",
+      "month": "JAN",
+      "day": "09",
+      "dow": "周六",
+      "dateColor": "linear-gradient(135deg,#a5b4fc,#3730a3)",
+      "typeLabel": "🎤 K-pop 演唱会",
+      "typeColor": "#6366f1",
+      "description": "EXO 主唱都暻秀巡演《DAY OFF》新加坡站！演员+歌手双栖，现场唱功稳到离谱，EXO-L 不要错过。公开售票 9 月已开，建议尽快查看余票。",
+      "venue": "Singapore Indoor Stadium, 2 Stadium Walk, Singapore 397691",
+      "dateRange": "2027年1月9日（周六）7pm",
+      "ticketInfo": "🎫 Ticketmaster 售票中",
+      "price": "S$238–328",
+      "priceNote": "VIP S$328 / CAT1 S$298 / CAT2 S$268 / CAT3 S$238",
+      "ticketUrl": "https://ticketmaster.sg/activity/detail/27sg_dohkyungsoo",
+      "btnText": "Ticketmaster 购票",
+      "sortDate": "2027-01-09",
+      "active": true
+    },
+    {
+      "id": "exists-back-to-school-star-theatre-2027-01",
+      "name": "Exists 乐队《Back to School》新加坡演唱会",
+      "type": "concert",
+      "priority": "normal",
+      "month": "JAN",
+      "day": "15",
+      "dow": "周五",
+      "dateColor": "linear-gradient(135deg,#fb923c,#7f1d1d)",
+      "typeLabel": "🎸 马来摇滚",
+      "typeColor": "#ef4444",
+      "description": "马来西亚传奇摇滚乐队 Exists 重返新加坡，经典情歌大合唱，适合怀旧乐迷。",
+      "venue": "The Star Theatre, 1 Vista Exchange Green, Singapore 138617",
+      "dateRange": "2027年1月15日（周五）8:30pm",
+      "ticketInfo": "🎫 STARTIX 售票中",
+      "price": "S$108–258",
+      "priceNote": "另收订票手续费",
+      "ticketUrl": "https://startix.sg/event/existbacktoschool",
+      "btnText": "STARTIX 购票",
+      "sortDate": "2027-01-15",
+      "active": true
+    },
+    {
+      "id": "gravity-songs-from-wicked-mbs-2026-12",
+      "name": "Gravity：Wicked 魔法坏女巫名曲音乐会（West End 原班女主）",
+      "type": "concert",
+      "priority": "normal",
+      "month": "DEC",
+      "day": "4",
+      "dow": "周五",
+      "sortDate": "2026-12-04",
+      "dateColor": "linear-gradient(135deg,#22c55e,#14532d)",
+      "typeLabel": "🎭 音乐剧音乐会",
+      "typeColor": "#16a34a",
+      "description": "伦敦西区三位「Elphaba」Kerry Ellis、Louise Dearman、Rachel Tucker 同台，现场演绎《Defying Gravity》等 Wicked 经典曲目。看过电影的大朋友小朋友都会跟着哼！",
+      "venue": "Sands Theatre, Marina Bay Sands, 10 Bayfront Avenue, Singapore 018956",
+      "dateRange": "12月4日（周五）– 12月6日（周日）",
+      "ticketInfo": "🎟️ 金沙官网发售中",
+      "price": "S$78 – S$168",
+      "priceNote": "以官网实际票价为准",
+      "ticketUrl": "https://www.marinabaysands.com/search.html?q=Gravity%20Wicked",
+      "btnText": "查看购票",
+      "active": true
+    },
+    {
+      "id": "asian-board-games-festival-2026-12",
+      "name": "Asian Board Games Festival 亚洲桌游节",
+      "type": "event",
+      "priority": "normal",
+      "month": "DEC",
+      "day": "4",
+      "dow": "周五",
+      "sortDate": "2026-12-04",
+      "dateColor": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "typeLabel": "🎲 桌游节",
+      "typeColor": "#d97706",
+      "description": "新加坡与日本桌游大集合，现场试玩新品、和设计师面对面。全家组队玩一下午，比刷手机有意思多了！",
+      "venue": "Sands Expo & Convention Centre, 10 Bayfront Avenue, Singapore 018956",
+      "dateRange": "12月4日（周五）– 12月6日（周日）",
+      "ticketInfo": "🎟️ 官网购票",
+      "price": "以官网为准",
+      "priceNote": "分单日与多日通票",
+      "ticketUrl": "https://www.asianboardgamesfestival.com/",
+      "btnText": "官网购票",
+      "active": true
+    },
+    {
+      "id": "game-on-dreamers-mbs-2026-12",
+      "name": "Game On, Dreamers! 2026（电竞 × 街机 × Cosplay 嘉年华）",
+      "type": "event",
+      "priority": "normal",
+      "month": "DEC",
+      "day": "11",
+      "dow": "周五",
+      "sortDate": "2026-12-11",
+      "dateColor": "linear-gradient(135deg,#8b5cf6,#1e1b4b)",
+      "typeLabel": "🎮 游戏嘉年华",
+      "typeColor": "#7c3aed",
+      "description": "6 项电竞赛事总奖金超 S$35,000，另有街机区、Cosplay Fight Club。部分体验偏刺激，带小朋友前先看看官网分区说明。",
+      "venue": "Marina Bay Sands Expo & Convention Centre, Basement 2, Halls D–F, 10 Bayfront Avenue, Singapore 018956",
+      "dateRange": "12月11日（周五）– 12月13日（周日）10am–10pm",
+      "ticketInfo": "🎟️ 官网购票",
+      "price": "S$20 – S$150",
+      "priceNote": "夜场票 S$20 起，三日通票 S$150",
+      "ticketUrl": "https://www.gameondreamers.com/",
+      "btnText": "官网购票",
+      "active": true
+    },
+    {
+      "id": "punggol-digital-district-opening-festival-2026-12",
+      "name": "榜鹅数码园区开幕节（1600 架无人机灯光秀）",
+      "type": "event",
+      "priority": "featured",
+      "month": "DEC",
+      "day": "11",
+      "dow": "周五",
+      "sortDate": "2026-12-11",
+      "dateColor": "linear-gradient(135deg,#06b6d4,#1e3a8a)",
+      "typeLabel": "🚁 科技嘉年华",
+      "typeColor": "#0891b2",
+      "description": "新园区开幕三天嘉年华：1,600 架无人机灯光秀、机器人展示、动手做小电子玩具，住东北部的家庭强烈推荐！",
+      "venue": "Punggol Digital District, Punggol Way, Singapore",
+      "dateRange": "12月11日（周五）– 12月13日（周日）",
+      "ticketInfo": "🆓 官网查看活动详情",
+      "price": "大部分免费",
+      "priceNote": "部分工作坊需预约",
+      "ticketUrl": "https://www.punggoldigitaldistrict.sg/events/Punggol%20Digital%20District%20Opening%20Festival",
+      "btnText": "活动详情",
+      "active": true
+    },
+    {
+      "id": "pacx-night-bayfront-2026-12",
+      "name": "PACX Night 滨海湾夜市嘉年华",
+      "type": "event",
+      "priority": "normal",
+      "month": "DEC",
+      "day": "23",
+      "dow": "周三",
+      "sortDate": "2026-12-23",
+      "dateColor": "linear-gradient(135deg,#f43f5e,#4c0519)",
+      "typeLabel": "🎡 夜市",
+      "typeColor": "#e11d48",
+      "description": "年底在滨海湾连开 9 晚：美食摊、现场演出、市集好物，还有游乐设施。圣诞到跨年都可以去逛，顺便看滨海湾夜景。",
+      "venue": "Bayfront Event Space, 12A Bayfront Avenue, Singapore 018970",
+      "dateRange": "12月23日（周三）– 12月31日（周四）",
+      "ticketInfo": "🎟️ 官网查看",
+      "price": "以官网为准",
+      "priceNote": "入场及游乐设施收费以官网为准",
+      "ticketUrl": "https://www.pacxnightssg.com/",
+      "btnText": "活动详情",
+      "active": true
+    },
+    {
+      "id": "mercury-festival-10-suntec-2026-12",
+      "name": "Mercury Festival 10：Mistletoe Valley 插画创作市集",
+      "type": "event",
+      "priority": "normal",
+      "month": "DEC",
+      "day": "25",
+      "dow": "周五",
+      "sortDate": "2026-12-25",
+      "dateColor": "linear-gradient(135deg,#a3e635,#365314)",
+      "typeLabel": "🎨 创作市集",
+      "typeColor": "#65a30d",
+      "description": "200 多位插画师、手作创作者齐聚，贴纸、徽章、明信片超好逛。门票才 S$7，圣诞假期带爱画画的孩子来淘宝最合适。",
+      "venue": "Suntec Singapore Convention & Exhibition Centre, Level 4 Hall 404, 1 Raffles Boulevard, Singapore 039593",
+      "dateRange": "12月25日（周五）– 12月27日（周日）12:30pm–8:30pm",
+      "ticketInfo": "🎟️ Klook 发售中",
+      "price": "S$7 – S$17",
+      "priceNote": "单日票 S$7，三日套票 S$17",
+      "ticketUrl": "https://www.klook.com/en-SG/activity/227484-mercury-festival-10-mistletoe-valley/",
+      "btnText": "Klook 购票",
+      "active": true
+    }
   ],
 
 
@@ -18391,7 +18873,7 @@ const SGLIVING_DATA = {
       "bookingUrl": "https://onz.sg/events/santa-claus-of-finland-flower-dome-2026"
     },
     {
-      "active": true,
+      "active": false,
       "id": "get-crafty-snowflake-mosaic-gbtb-2026-11",
       "name": "Get Crafty! 雪花马赛克杯垫手作（花穹）",
       "icon": "❄️",
@@ -18645,6 +19127,156 @@ const SGLIVING_DATA = {
       "duration": "1–2 小时",
       "bookingUrl": "https://www.google.com/search?q=Downtown+East+Christmas+Fest+2026+Begonia+Square"
     },
+    {
+      "active": true,
+      "id": "superpark-glow-all-out-2026-11",
+      "name": "SuperPark「Glow All Out」霓虹夜光乐园（Suntec City）",
+      "icon": "✨",
+      "topGradient": "linear-gradient(90deg,#a855f7,#22d3ee)",
+      "ageRange": "适合 4–12 岁（7–9 岁最佳）",
+      "description": "年终假期限定霓虹主题：LED 发光球池、创意手作站、夜光跑酷挑战和迪斯科，周六还有霓虹表演，每天下午 3 点后开启。",
+      "highlight": "7–9 岁孩子最爱「闯关+拿成绩」，Glow Run 夜光挑战赛能和小伙伴比速度；室内空调场地，雨天也能尽情放电",
+      "location": "3 Temasek Boulevard, #02-477, Suntec City, Singapore 038983",
+      "dateRange": "11月21日 – 2027年1月3日，每日 3pm 起",
+      "cost": "以官网/现场票价为准",
+      "duration": "约 2–3 小时",
+      "bookingUrl": "https://www.superpark.com.sg/events/glow-all-out/"
+    },
+    {
+      "active": true,
+      "id": "ikea-christmas-vinterland-2026-11",
+      "name": "IKEA 圣诞 Vinterland 冬日乐园（Tampines 主场）",
+      "icon": "🎄",
+      "topGradient": "linear-gradient(90deg,#facc15,#1d4ed8)",
+      "ageRange": "全年龄（3–10 岁最合适）",
+      "description": "IKEA Tampines 有圣诞市集、巨型圣诞树、人工降雪和瑞典 Lucia 节游行；Alexandra 和 Jurong 分店有圣诞老人 & BLAHAJ 鲨鱼见面会和手工坊，还有儿童贴纸寻宝路线。",
+      "highlight": "7–9 岁孩子能独立完成贴纸寻宝任务，有成就感；顺便了解北欧圣诞习俗，逛完还能吃瑞典肉丸，周末一家人省心又便宜",
+      "location": "IKEA Tampines, 60 Tampines North Drive 2, Singapore 528764",
+      "dateRange": "11月9日 – 2027年1月3日",
+      "cost": "免费入场（部分工作坊需报名）",
+      "duration": "约 2 小时",
+      "bookingUrl": "https://www.google.com/search?q=IKEA+Singapore+Christmas+Vinterland+2026"
+    },
+    {
+      "active": true,
+      "id": "pororo-park-christmas-marina-square-2026-11",
+      "name": "Pororo Park 啵乐乐乐园圣诞季（Marina Square）",
+      "icon": "🐧",
+      "topGradient": "linear-gradient(90deg,#7dd3fc,#2563eb)",
+      "ageRange": "2–8 岁（适合带弟弟妹妹）",
+      "description": "圣诞限定：圣诞版 Pororo 见面、节日表演、DIY 雪花球手作和魔术秀。注意：Marina Square 这家乐园预计 2027 年 3 月结束营业。",
+      "highlight": "对 7–9 岁孩子偏低龄，但 DIY 雪花球和魔术秀他们也能玩得投入；家里有弟弟妹妹的话一次满足全家，结业前最后一个圣诞值得去",
+      "location": "Pororo Park, Marina Square, 6 Raffles Boulevard, Singapore 039594",
+      "dateRange": "11月21日起（圣诞节目）",
+      "cost": "按游玩时长计费（以官网为准）",
+      "duration": "约 2–3 小时",
+      "bookingUrl": "https://ecom.roller.app/pororopark/media/en/home"
+    },
+    {
+      "active": true,
+      "id": "tayo-station-christmas-2026-11",
+      "name": "Tayo Station 小巴士太友圣诞活动",
+      "icon": "🚌",
+      "topGradient": "linear-gradient(90deg,#60a5fa,#facc15)",
+      "ageRange": "2–7 岁",
+      "description": "圣诞限定：圣诞版 Tayo 见面会、周日舞台表演、雪花球和填色手作活动。",
+      "highlight": "主要适合学龄前，7–9 岁孩子可当「小哥哥小姐姐」陪弟妹玩；手作环节大孩子也能参与，适合二胎家庭",
+      "location": "Tayo Station Singapore（地址见官网）",
+      "dateRange": "11月21日 – 12月25日",
+      "cost": "以官网为准",
+      "duration": "约 2 小时",
+      "bookingUrl": "https://tayostation.com/event/christmas-2026/"
+    },
+    {
+      "active": true,
+      "id": "doulos-hope-book-fair-vivocity-2026-11",
+      "name": "Doulos Hope 海上书展船（VivoCity）",
+      "icon": "🚢",
+      "topGradient": "linear-gradient(90deg,#38bdf8,#1e40af)",
+      "ageRange": "适合全年龄（儿童需成人陪同）",
+      "description": "全球巡游的书展船靠岸怡丰城，船上 2,000 多种图书，儿童绘本和英文读物价格实惠，免费入场但需提前网上预约。",
+      "highlight": "7–9 岁正是自主阅读起步期，上船「寻宝」挑书很有仪式感；顺便聊聊航海和世界各地，比逛商场更有收获",
+      "location": "VivoCity Waterfront Promenade, 1 HarbourFront Walk, Singapore 098585",
+      "dateRange": "即日起至 12月13日（周二至周日 11am–9pm，周一休）",
+      "cost": "免费（需预约）",
+      "duration": "1–2 小时",
+      "bookingUrl": "https://gbaships.littleboxoffice.com/browse"
+    },
+    {
+      "active": true,
+      "id": "season-of-curiosity-kidsstop-2026-12",
+      "name": "Season of Curiosity 冬日奇趣季（KidsSTOP 科学中心）",
+      "icon": "❄️",
+      "topGradient": "linear-gradient(90deg,#a5f3fc,#0e7490)",
+      "ageRange": "适合 18 个月 – 8 岁",
+      "description": "KidsSTOP 圣诞特别企划：玩雪、做雪花球、3D 笔画圣诞挂饰、气球造型和节日彩绘。",
+      "highlight": "7–8 岁孩子能独立完成 3D 笔挂饰和雪花球，手作成品可以挂上自家圣诞树；有弟弟妹妹的家庭可以一起玩",
+      "location": "KidsSTOP, Science Centre Singapore, 15 Science Centre Road, Singapore 609081",
+      "dateRange": "12月14日 – 12月27日",
+      "cost": "KidsSTOP 门票（以官网为准）",
+      "duration": "2–3 小时",
+      "bookingUrl": "https://www.science.edu.sg/whats-on/whats-on/visit-us/kidsstop/for-families/season-of-curiosity"
+    },
+    {
+      "active": true,
+      "id": "kids-festival-pearls-hill-terrace-2026-12",
+      "name": "Pearl's Hill Terrace 儿童节（手作工作坊 + 15 站集章）",
+      "icon": "🎨",
+      "topGradient": "linear-gradient(90deg,#fda4af,#be123c)",
+      "ageRange": "适合 4–12 岁",
+      "description": "周末两天的儿童手作节：姜饼屋、雪花球、天然 Jagua 彩绘等工作坊，加上艺术市集和 15 站集章游戏。",
+      "highlight": "集章路线让 7–9 岁孩子自己看地图找站点，锻炼方向感；姜饼屋和雪花球难度刚好，成就感满满",
+      "location": "Pearl's Hill Terrace, Singapore 168976（牛车水附近）",
+      "dateRange": "12月12日（周六）– 12月13日（周日）",
+      "cost": "部分免费，工作坊另收费",
+      "duration": "半天",
+      "bookingUrl": "https://195pearlshillterrace.com/"
+    },
+    {
+      "active": true,
+      "id": "punggol-pdd-festival-family-2026-12",
+      "name": "榜鹅数码园区开幕节 · 无人机秀 & 机器人亲子日",
+      "icon": "🤖",
+      "topGradient": "linear-gradient(90deg,#67e8f9,#1d4ed8)",
+      "ageRange": "适合 6 岁以上",
+      "description": "1,600 架无人机灯光秀、机器人展示、动手组装小电子玩具，一次满足科技迷孩子。",
+      "highlight": "7–9 岁对机器人和无人机最好奇，现场动手做小装置比看展更投入；晚上的无人机秀是全家的高光时刻",
+      "location": "Punggol Digital District, Punggol Way, Singapore",
+      "dateRange": "12月11日（周五）– 12月13日（周日）",
+      "cost": "大部分免费",
+      "duration": "半天 + 晚上灯光秀",
+      "bookingUrl": "https://www.punggoldigitaldistrict.sg/events/Punggol%20Digital%20District%20Opening%20Festival"
+    },
+    {
+      "active": true,
+      "id": "adventure-cove-last-splash-2026-12",
+      "name": "Adventure Cove 水上乐园「最后一跃」（2027 全年闭园前）",
+      "icon": "🌊",
+      "topGradient": "linear-gradient(90deg,#5eead4,#0f766e)",
+      "ageRange": "适合 4 岁以上（部分滑道有身高限制）",
+      "description": "圣淘沙 Adventure Cove 将于 2027 年全年闭园改造，12 月 31 日前是最后机会！推出买 2 送 1、买 3 送 1 家庭优惠。",
+      "highlight": "7–9 岁身高基本能玩大部分滑道和浮潜湾，和魔鬼鱼一起游泳是难忘体验；趁假期赶在闭园前去一次",
+      "location": "Adventure Cove Waterpark, Resorts World Sentosa, 8 Sentosa Gateway, Singapore 098269",
+      "dateRange": "即日起至 12月31日",
+      "cost": "买 2 送 1 / 买 3 送 1（以官网为准）",
+      "duration": "一整天",
+      "bookingUrl": "https://www.rwsentosa.com/en/play/adventure-cove-waterpark"
+    },
+    {
+      "active": true,
+      "id": "christmas-at-the-stables-equal-2026-12",
+      "name": "Christmas at the Stables 马厩圣诞日（EQUAL 治疗马场）",
+      "icon": "🐴",
+      "topGradient": "linear-gradient(90deg,#fcd34d,#92400e)",
+      "ageRange": "适合全家",
+      "description": "治疗马慈善机构 EQUAL 开放马厩：参观马房、牵马散步、坐拖拉机绕场，门票收入用于公益。",
+      "highlight": "7–9 岁孩子近距离照顾马儿、了解治疗马如何帮助特殊需要人士，是很好的同理心教育",
+      "location": "EQUAL（Equine Assisted Learning），Singapore",
+      "dateRange": "12月5日（周六）– 12月6日（周日）",
+      "cost": "以 Klook 页面为准",
+      "duration": "2 小时",
+      "bookingUrl": "https://www.klook.com/en-SG/activity/81351-christmas-stables-singapore/"
+    }
   ],
 
 
@@ -19732,7 +20364,7 @@ const SGLIVING_DATA = {
       chineseTitle: "愤怒的小鸟大电影3",
       type: "family",
       rating: 0,
-      releaseDate: "2026-12-31",
+      releaseDate: "2026-12-23",
       genre: "动画 / 喜剧 / 冒险",
       language: "英语 · 中英文字幕",
       duration: "约 95 分钟（预计）",
@@ -21387,7 +22019,7 @@ const SGLIVING_DATA = {
       chineseTitle: "沙丘3",
       type: "coming-soon",
       rating: 8.2,
-      releaseDate: "2026-12-16",
+      releaseDate: "2026-12-17",
       genre: "科幻 / 冒险",
       language: "英语 · 中文字幕",
       duration: "150 分钟",
@@ -21408,7 +22040,7 @@ const SGLIVING_DATA = {
         "🎬 影片特色 《沙丘》三部曲终章 · 强烈推荐 IMAX"
       ],
       badge: "new",
-      badgeText: "🆕 12/16 上映",
+      badgeText: "🆕 12/17 上映",
       ageGuide: "美国 PG-13 · 新加坡分级待定"
     },
     {
@@ -21696,7 +22328,7 @@ const SGLIVING_DATA = {
       "badge": "hot",
       "badgeText": "🔥 华语热映",
       "ageGuide": "M18 · 暴力及粗口，不适合儿童",
-      "active": true
+      "active": false
     },
     {
       "id": "further-mis-adventures-of-cliff-booth-2026-11",
@@ -22024,7 +22656,7 @@ const SGLIVING_DATA = {
       "chineseTitle": "狼人",
       "type": "coming-soon",
       "rating": 7.5,
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2027-01-07",
       "genre": "恐怖 / 历史",
       "language": "英语",
       "duration": "待公布",
@@ -22039,7 +22671,7 @@ const SGLIVING_DATA = {
       ],
       "posterEmoji": "🐺",
       "bgGradient": "linear-gradient(135deg,#111827,#78350f)",
-      "posterUrl": "",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "highlights": [
         "🎬 导演 Robert Eggers（《女巫》《灯塔》《诺斯费拉图》）",
         "🌟 Aaron Taylor-Johnson · Willem Dafoe · Lily-Rose Depp",
@@ -22242,6 +22874,197 @@ const SGLIVING_DATA = {
       "ageGuide": "分级待定 · 预计适合全家（7 岁+）",
       "active": true
     },
+    {
+      "id": "rope-curse-4-kuntilanak-2026-11",
+      "title": "The Rope Curse 4: Kuntilanak",
+      "chineseTitle": "粽邪4：坤蒂拉娜",
+      "type": "chinese",
+      "rating": 6.3,
+      "releaseDate": "2026-11-19",
+      "genre": "恐怖 / 惊悚 / 悬疑",
+      "language": "华语为主 · 中英字幕",
+      "duration": "120 分钟",
+      "cast": "陈雪甄 Vera Chen · 徐钧浩 Wilson Hsu",
+      "director": "廖士涵",
+      "description": "台湾招牌民俗恐怖 IP「粽邪」第四部，第一次把故事搬到印尼，碰上当地传说中的女鬼坤蒂拉娜。系列老粉会看到熟悉面孔，民俗元素换成了南洋风味，新鲜感十足。胆子大的成年人周末夜场刺激一下，NC16 不适合孩子。",
+      "tags": [
+        "台湾",
+        "恐怖片",
+        "民俗",
+        "印尼取景"
+      ],
+      "posterEmoji": "👻",
+      "bgGradient": "linear-gradient(135deg,#4b5563,#111827)",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9LX0QtkjolqOgqOFhUZBVz9ZniD.jpg",
+      "highlights": [
+        "🎬 导演 廖士涵（《粽邪》系列）",
+        "🌟 陈雪甄 · 徐钧浩（系列老面孔回归）",
+        "📍 取景地 系列首次走出台湾，故事设定在印尼"
+      ],
+      "badge": "chinese",
+      "badgeText": "🀄 华语恐怖 · 热映中",
+      "ageGuide": "NC16 · 仅限 16 岁以上",
+      "active": true
+    },
+    {
+      "id": "garance-another-day-2026-12",
+      "title": "Another Day",
+      "chineseTitle": "加朗斯（法国剧情片）",
+      "type": "coming-soon",
+      "rating": 7.2,
+      "releaseDate": "2026-12-10",
+      "genre": "剧情",
+      "language": "法语 · 英文字幕",
+      "duration": "120 分钟",
+      "cast": "Adèle Exarchopoulos · Sara Giraudeau · Mathilde Roehrich",
+      "director": "Jeanne Herry",
+      "description": "2026 戛纳主竞赛片，《阿黛尔的生活》女主 Adèle Exarchopoulos 演一位跨越八年、慢慢直面酗酒问题的女演员，表演张力满满。适合喜欢欧洲文艺片、人物刻画细腻的成年观众，R21 级不适合孩子。",
+      "tags": [
+        "戛纳",
+        "法国电影",
+        "文艺片",
+        "12月上映"
+      ],
+      "posterEmoji": "🍷",
+      "bgGradient": "linear-gradient(135deg,#f9a8d4,#831843)",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+      "highlights": [
+        "🎬 导演 Jeanne Herry（《收养》《我会一直看着你们的脸》）",
+        "🌟 Adèle Exarchopoulos · Sara Giraudeau · Mathilde Roehrich",
+        "🏆 入围 2026 年第 79 届戛纳电影节主竞赛单元"
+      ],
+      "badge": "new",
+      "badgeText": "🎞️ 12月10日上映",
+      "ageGuide": "R21 · 仅限 21 岁以上",
+      "active": true
+    },
+    {
+      "id": "zero-ad-birth-of-christ-2026-12",
+      "title": "Zero A.D.",
+      "chineseTitle": "公元零年",
+      "type": "coming-soon",
+      "rating": 6.5,
+      "releaseDate": "2026-12-11",
+      "genre": "剧情 / 历史 / 惊悚",
+      "language": "英语 · 中文字幕",
+      "duration": "115 分钟",
+      "cast": "Deva Cassel · Jim Caviezel · Sam Worthington · Ben Mendelsohn · Gael García Bernal",
+      "director": "Alejandro Gómez Monteverde",
+      "description": "圣诞档史诗片：年轻的母亲玛利亚要在希律王的追杀下保护刚出生的孩子。卡司很强，「阿凡达」Sam Worthington、「耶稣受难记」Jim Caviezel 演希律王，摩洛哥实景拍摄，画面有大片质感。适合对历史/宗教题材感兴趣的成年人和青少年，分级待公布，带孩子前请先确认。",
+      "tags": [
+        "圣诞档",
+        "史诗",
+        "历史",
+        "12月上映"
+      ],
+      "posterEmoji": "⭐",
+      "bgGradient": "linear-gradient(135deg,#fde68a,#78350f)",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "highlights": [
+        "🎬 导演 Alejandro Gómez Monteverde（《自由之声》）",
+        "🌟 Deva Cassel · Jim Caviezel · Sam Worthington · Ben Mendelsohn · Gael García Bernal",
+        "📍 取景地 摩洛哥实景拍摄，Angel Studios 出品"
+      ],
+      "badge": "new",
+      "badgeText": "🎞️ 12月11日上映",
+      "ageGuide": "分级待定 · 建议 13 岁以上",
+      "active": true
+    },
+    {
+      "id": "will-you-still-be-my-friend-2026-12",
+      "title": "Will You Still Be My Friend",
+      "chineseTitle": "日光",
+      "type": "chinese",
+      "rating": 7.3,
+      "releaseDate": "2026-12-04",
+      "genre": "剧情 / 成长",
+      "language": "华语 / 台语",
+      "duration": "101 分钟",
+      "cast": "王界登 · 雷峰鸣 · 陆弈静 · 龙天翔",
+      "director": "吕柏勋",
+      "description": "台湾西南渔村两个 13 岁男孩的友情故事，其中一个刚从新加坡搬回去——新加坡观众会很有共鸣。村里太阳能开发案引发的冲突考验着少年友谊，温柔又真实。适合和大一点的孩子一起看，聊聊友情和家乡。",
+      "tags": [
+        "华语",
+        "台湾",
+        "成长",
+        "友情",
+        "新加坡元素"
+      ],
+      "posterEmoji": "☀️",
+      "bgGradient": "linear-gradient(135deg,#fde047,#0369a1)",
+      "posterUrl": "",
+      "highlights": [
+        "🎬 导演 吕柏勋（首部剧情长片）",
+        "🌟 王界登 · 雷峰鸣 · 陆弈静 · 龙天翔",
+        "📍 取景地 台湾西南沿海渔村，主角之一从新加坡回乡"
+      ],
+      "badge": "chinese",
+      "badgeText": "🇹🇼 台湾 12/4 · 新加坡待定",
+      "ageGuide": "分级待定 · 预计适合 10 岁以上陪同观看",
+      "active": true
+    },
+    {
+      "id": "above-the-below-2026-12",
+      "title": "Above the Below",
+      "chineseTitle": "深渊之上",
+      "type": "coming-soon",
+      "rating": 6.5,
+      "releaseDate": "2026-12-04",
+      "genre": "惊悚 / 科幻 / 动作",
+      "language": "英语",
+      "duration": "87 分钟",
+      "cast": "伊德瑞斯·艾尔巴 · 凯特琳·菲茨杰拉德 · 赫洛·菲因斯·迪金",
+      "director": "伊德瑞斯·艾尔巴 / 马丁·欧文",
+      "description": "三名宇航员的返回舱沉入海底，氧气有限，必须自救逃生。不到 90 分钟的紧凑密室求生片，Idris Elba 自导自演，适合想看刺激又不想坐太久的爸爸妈妈。",
+      "tags": [
+        "惊悚",
+        "求生",
+        "Idris Elba"
+      ],
+      "posterEmoji": "🌊",
+      "bgGradient": "linear-gradient(135deg,#0ea5e9,#0c0a09)",
+      "posterUrl": "",
+      "highlights": [
+        "🎬 导演 伊德瑞斯·艾尔巴（首次执导长片）· 马丁·欧文（《LAPD 非洲猫》）",
+        "🌟 伊德瑞斯·艾尔巴 · 凯特琳·菲茨杰拉德 · 赫洛·菲因斯·迪金",
+        "🎬 影片特色 深海返回舱密室求生，87 分钟紧凑节奏"
+      ],
+      "badge": "new",
+      "badgeText": "🆕 12 月上映 · 新加坡档期以影院为准",
+      "ageGuide": "预计 PG13 · 不建议 7–9 岁观看",
+      "active": true
+    },
+    {
+      "id": "wicker-2026-12",
+      "title": "Wicker",
+      "chineseTitle": "柳条丈夫",
+      "type": "coming-soon",
+      "rating": 7,
+      "releaseDate": "2026-12-18",
+      "genre": "奇幻 / 喜剧 / 剧情",
+      "language": "英语",
+      "duration": "106 分钟",
+      "cast": "奥利维亚·科尔曼 · 亚历山大·斯卡斯加德 · 伊丽莎白·德比齐 · 彼特·丁拉基",
+      "director": "Alex Huston Fischer / Eleanor Wilson",
+      "description": "孤独的渔妇请一位神秘工匠用柳条为她编出一个丈夫，结果整个村子都被搅乱了。成人童话风格，荒诞又温暖，奥斯卡影后 Olivia Colman 加「柳条版」Skarsgård，适合爸妈约会夜。",
+      "tags": [
+        "奇幻",
+        "成人童话",
+        "Olivia Colman"
+      ],
+      "posterEmoji": "🧺",
+      "bgGradient": "linear-gradient(135deg,#d6d3d1,#57534e)",
+      "posterUrl": "",
+      "highlights": [
+        "🎬 导演 Alex Huston Fischer · Eleanor Wilson（《Mountain Talk》）",
+        "🌟 奥利维亚·科尔曼 · 亚历山大·斯卡斯加德 · 伊丽莎白·德比齐 · 彼特·丁拉基",
+        "🏆 获奖记录 主演 Olivia Colman 为奥斯卡最佳女主角得主"
+      ],
+      "badge": "new",
+      "badgeText": "🆕 12/18 · 新加坡档期以影院为准",
+      "ageGuide": "预计 NC16 · 不适合儿童",
+      "active": true
+    }
   ]
 
 };
